@@ -4,13 +4,13 @@ A browser music player for MIDI compositions rendered to **stems**: one audio fi
 (SoundFont). It plays the stems as one mix with a per-channel mixer, switches renders at the same position for A/B
 listening, and gives a piano roll the MIDI notes in seconds.
 
-Status: **0.0.0.** A headless engine plus Web Components built with Lit (`<dt-music-app>`, `<dt-library>`,
+Status: **0.3.2.** A headless engine plus Web Components built with Lit (`<dt-music-app>`, `<dt-library>`,
 `<dt-transport>`, `<dt-piano-roll>`, `<dt-mixer>`, `<dt-track-notes>`). Not published to npm yet.
 
 ## Install
 
 ```bash
-npm install midi-studio-player
+npm install github:fernandorff/midi-studio-player
 ```
 
 ES module only, with TypeScript declarations. One runtime dependency, `lit`, kept external so a page with other Lit
